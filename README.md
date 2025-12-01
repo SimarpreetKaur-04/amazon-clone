@@ -1,4 +1,4 @@
-This is a **frontend clone of Amazon** built using **HTML** and **CSS**.  
+This is a frontend clone of Amazon built using HTML and CSS.  
 The project focuses on practicing **layout design, responsiveness, and UI structuring** for an e-commerce homepage.
 
 ---
